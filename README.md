@@ -1,7 +1,17 @@
-# IoTMDD
+# IoTMDDQML
 
 <p align="center">
   <img src="1.png">
 </p>
 
 A Model-Driven Development (MDD) software for IoT devices (Arduino or ESP32). Its purpose is to generate .JSON files to be transformed into real code by a transformer.
+
+1 - Compile IoTMDDQML
+```bash
+cmake .
+make
+```
+
+2 - Run IoTMDDQML
+```
+./appIoTMDDQML
